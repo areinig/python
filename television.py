@@ -50,7 +50,7 @@ class Television:
             if self.__volume > Television.MIN_VOLUME:
                 self.__volume -= 1
     
-    def__str__(self):
+    def __str__(self):
         v = 0
         c = 0
         p = False
@@ -60,7 +60,7 @@ class Television:
         else:
             v = self.__volume
         
-        if self.__power:
+        if self.__status:
             p = True
         
         c = self.__channel
